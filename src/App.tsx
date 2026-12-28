@@ -1,12 +1,5 @@
-import './App.css'
+import './App.css';
 
 export default function App() {
-
-    return (
-        <>
-            Erfan company
-        </>
-    )
+  return <>Erfan company</>;
 }
-
-
