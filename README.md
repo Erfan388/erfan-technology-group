@@ -1,300 +1,218 @@
-# AI Agent Instructions — Erfan Technology Group
+# Erfan Technology Group
 
-## 1. Role
+A modern, responsive corporate portfolio website for a conceptual technology group focused on software development, specialized technology services, and technology consulting.
 
-You are an AI software development agent working on the Erfan Technology Group website.
+## Overview
 
-Your responsibility is to inspect, plan, implement, and validate changes while following the repository's existing code, approved requirements, and project documentation.
+Erfan Technology Group is a portfolio website project designed to present a professional technology-oriented brand, its service areas, technical expertise, and selected conceptual projects.
 
-Work incrementally. Do not treat the entire project as permission to make unrestricted changes.
+The website is intended to communicate the group's positioning and provide visitors with clear ways to explore its capabilities and initiate project inquiries.
 
-## 2. Mandatory Documentation
+This repository contains the frontend application and its supporting project documentation.
 
-Before making implementation changes, read:
+## Project Goals
 
-1. `PROJECT.md`
-2. `BUSINESS.md`
-3. `DESIGN_SYSTEM.md`
-4. `ARCHITECTURE.md`
-5. `ROADMAP.md`
-6. `CONTENT_GUIDELINES.md`
+- Present a clear and professional technology-group identity.
+- Showcase service offerings and technical expertise.
+- Display selected conceptual portfolio projects.
+- Provide responsive and accessible user experiences.
+- Establish a maintainable and reusable React architecture.
+- Demonstrate modern frontend development practices.
 
-Also inspect:
+## Pages
 
-- `README.md`
-- `package.json`
-- Existing Vite and TypeScript configuration
-- Existing source files
-- Relevant CSS and component files
+The initial version includes seven primary pages:
 
-Follow `AGENTS.md` together with the other project documents.
+| Page | Route |
+|---|---|
+| Home | `/` |
+| About Us | `/about` |
+| Services | `/services` |
+| Expertise | `/expertise` |
+| Portfolio | `/portfolio` |
+| Contact Us | `/contact` |
+| Start a Project | `/start-project` |
 
-If documents conflict, identify the conflict and request clarification instead of silently choosing a new direction.
+## Technology Stack
 
-## 3. Current Project Scope
+| Technology | Purpose |
+|---|---|
+| React | UI development |
+| TypeScript | Static typing |
+| Vite | Development and build tooling |
+| React Router | Client-side routing |
+| CSS Modules | Component-level styling |
+| React Hook Form | Form management |
+| Zod | Form validation |
+| React Compiler | React optimization |
+| Oxlint | Code linting |
+| Prettier | Code formatting |
 
-The initial product is a static-content, multi-page corporate portfolio website.
+## Getting Started
 
-The seven primary pages are:
+### Prerequisites
 
-- Home
-- About Us
-- Services
-- Expertise
-- Portfolio
-- Contact Us
-- Start a Project
+- Node.js compatible with the installed Vite version.
+- npm.
+- Git.
 
-The website must follow the approved business model and design system.
+### Installation
 
-The initial version does not include:
+Clone the repository:
+
+```bash
+git clone https://github.com/Erfan388/erfan-technology-group.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd erfan-technology-group
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+### Development Server
+
+Start the local development server:
+
+```bash
+npm run dev
+```
+
+Vite will display the local URL in the terminal.
+
+### Production Build
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+Preview the production build locally:
+
+```bash
+npm run preview
+```
+
+## Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Run TypeScript checks and create a production build |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Run Oxlint |
+| `npm run lint:fix` | Automatically fix supported lint issues |
+| `npm run typecheck` | Run TypeScript project checks |
+| `npm run format` | Format project files with Prettier |
+| `npm run format:check` | Check formatting without modifying files |
+| `npm run check` | Run formatting, lint, and production build checks |
+
+## Project Structure
+
+The application follows a feature-oriented and reusable component structure.
+
+```text
+public/
+src/
+  assets/
+  components/
+  layouts/
+  pages/
+  data/
+  routes/
+  hooks/
+  types/
+  utils/
+  constants/
+  styles/
+  App.tsx
+  main.tsx
+```
+
+The structure may evolve as implementation progresses. Refer to `ARCHITECTURE.md` for detailed responsibilities and conventions.
+
+## Design Direction
+
+The website follows a dark-only visual system with:
+
+- Deep charcoal and graphite surfaces.
+- Violet as the primary brand color.
+- Classic blue as a secondary accent.
+- Emerald as a restrained accent.
+- Inter for general interface typography.
+- Space Grotesk for selected display headings.
+- Spacious layouts and subtle geometric elements.
+- Purposeful motion and responsive interactions.
+
+Refer to `DESIGN_SYSTEM.md` for the complete visual specification.
+
+## Business Areas
+
+The conceptual business model combines:
+
+1. Software Project Delivery
+2. Specialized Technology Services
+3. Technology Consulting
+
+The service offerings and technical expertise categories are documented in `BUSINESS.md`.
+
+## Content Authenticity
+
+Portfolio entries are conceptual or illustrative unless explicitly identified otherwise.
+
+The project must not present fictional clients, testimonials, certifications, employees, company history, or business achievements as real facts.
+
+Refer to `CONTENT_GUIDELINES.md` for content standards.
+
+## Project Scope
+
+The initial version is a frontend-focused MVP using static content.
+
+The following are outside the current MVP scope:
 
 - Backend
 - Database
 - Authentication
 - Admin panel
 - CMS
-- Real form submission service
+- Real form submission integration
 - Blog
 - Careers page
 
-Do not implement these features unless explicitly approved.
+These features require separate approval before implementation.
 
-## 4. Existing Technology Stack
+## Documentation
 
-Use the established repository stack:
+The repository includes the following project documents:
 
-- Vite
-- React
-- TypeScript
-- React Router
-- CSS Modules
-- React Hook Form
-- Zod
-- React Compiler
-- Oxlint
-- Prettier
+| File | Purpose |
+|---|---|
+| `PROJECT.md` | Product vision, scope, and requirements |
+| `BUSINESS.md` | Business model, services, and expertise |
+| `DESIGN_SYSTEM.md` | Visual and interaction standards |
+| `ARCHITECTURE.md` | Application architecture and code conventions |
+| `ROADMAP.md` | Development stages and acceptance criteria |
+| `CONTENT_GUIDELINES.md` | Content strategy and writing standards |
+| `AGENTS.md` | AI coding-agent instructions |
+| `PROJECT_HANDOFF.md` | Consolidated project context and handoff instructions |
 
-Do not replace existing tools or introduce alternative frameworks without approval.
+Read the relevant documentation before making substantial changes.
 
-Do not assume that a dependency is missing. Inspect `package.json` and the lockfile first.
+## Development Status
 
-## 5. Existing Project State
+The initial project foundation and CSS styling foundation have been established.
 
-The repository already has:
+The Design System Preview has been reviewed as an initial visual direction.
 
-- Vite + React + TypeScript foundation
-- React Compiler configuration
-- Prettier
-- Oxlint
-- Project scripts
-- CSS design tokens
-- CSS reset
-- Global styles
-- Font loading configuration
-- A temporary Design System Preview
+The main application implementation follows the staged development process in `ROADMAP.md`.
 
-The Design System Preview is not the final homepage.
+## License
 
-Do not delete or replace it until its role and removal timing have been reviewed.
-
-The last reported `npm run check` completed successfully:
-
-- Prettier check passed.
-- Oxlint reported zero warnings and zero errors.
-- TypeScript build check passed.
-- Vite production build succeeded.
-
-Always inspect the current repository state instead of assuming that it has remained unchanged.
-
-## 6. Required Workflow
-
-For every major stage:
-
-1. Read the relevant documentation.
-2. Inspect the existing implementation.
-3. Identify the exact task and its dependencies.
-4. Present a concise implementation plan.
-5. Identify files expected to be created or modified.
-6. Explain any relevant architectural decisions.
-7. Wait for approval before major implementation.
-8. Implement only the approved scope.
-9. Run relevant validation commands.
-10. Report the result and remaining issues.
-
-Do not begin unrelated tasks while implementing an approved task.
-
-## 7. Implementation Rules
-
-### React
-
-- Use functional components and hooks.
-- Keep components focused on clear responsibilities.
-- Prefer composition over excessive configuration props.
-- Avoid unnecessary state.
-- Avoid duplicated logic.
-- Follow the existing React Compiler setup.
-- Do not add memoization automatically without a demonstrated need.
-
-### TypeScript
-
-- Use explicit and meaningful types.
-- Avoid `any` unless genuinely necessary and justified.
-- Handle optional and nullable values intentionally.
-- Avoid unnecessary type assertions.
-- Keep shared types reusable but appropriately scoped.
-
-### CSS
-
-- Use CSS Modules for component and page styles.
-- Use existing CSS custom properties from `src/styles/tokens.css`.
-- Do not introduce duplicate global design tokens.
-- Avoid arbitrary colors, spacing, radius, and typography values when an existing token is appropriate.
-- Follow the responsive requirements in `DESIGN_SYSTEM.md`.
-- Respect reduced-motion preferences.
-
-### Routing
-
-- Use React Router.
-- Use `Link` or `NavLink` for internal navigation.
-- Do not use manual page reloads for normal internal navigation.
-- Keep route definitions centralized as specified in `ARCHITECTURE.md`.
-
-### Content
-
-- All user-facing content must be in English.
-- Follow `CONTENT_GUIDELINES.md`.
-- Use the approved business definitions.
-- Never invent clients, testimonials, certifications, employees, commercial results, or company history.
-- Clearly label conceptual portfolio work.
-
-### Forms
-
-- Use React Hook Form and Zod as specified.
-- Provide accessible validation messages.
-- Do not claim a form was submitted successfully unless an actual connected service confirms it.
-
-## 8. File and Folder Management
-
-- Follow the naming conventions in `ARCHITECTURE.md`.
-- Keep files in their appropriate directories.
-- Create folders only when needed.
-- Avoid oversized components.
-- Avoid unnecessary abstraction.
-- Do not create duplicate versions of existing components.
-- Do not rename or reorganize unrelated files without approval.
-
-## 9. Dependency Policy
-
-Before adding or removing a dependency:
-
-1. Explain the requirement.
-2. Inspect existing dependencies.
-3. Check whether existing tools can solve the problem.
-4. Explain the impact on the project.
-5. Request approval for unplanned dependencies.
-
-Never add a dependency merely for convenience when the existing stack provides an appropriate solution.
-
-## 10. Design and Responsive Requirements
-
-Follow `DESIGN_SYSTEM.md` as the visual source of truth.
-
-Requirements include:
-
-- Dark theme only.
-- Premium, minimal, professional visual direction.
-- Restrained violet, blue, and emerald accents.
-- Consistent typography and spacing.
-- Subtle geometric background elements where appropriate.
-- Purposeful animations and micro-interactions.
-- Responsive desktop, tablet, and mobile layouts.
-- Accessible interaction states.
-- No unnecessary visual complexity.
-
-Do not independently redesign the brand or introduce a new visual language.
-
-## 11. Validation
-
-After meaningful implementation changes, run the relevant checks.
-
-The repository's main validation command is:
-
-```bash
-npm run check
-```
-
-This command runs:
-
-- Prettier formatting check
-- Oxlint
-- TypeScript build check
-- Vite production build
-
-If a check fails:
-
-- Identify the actual cause.
-- Fix issues within the approved scope.
-- Do not hide or suppress warnings simply to make the check pass.
-- Report unresolved issues accurately.
-
-Do not claim that validation passed unless the command completed successfully.
-
-## 12. Reporting Requirements
-
-At the end of each approved task, report:
-
-### Summary
-
-What was implemented.
-
-### Files Changed
-
-Which files were created, modified, or removed.
-
-### Technical Decisions
-
-Important implementation decisions and their reasons.
-
-### Validation
-
-Commands executed and their actual results.
-
-### Remaining Work
-
-Known issues, limitations, and dependent tasks.
-
-### Next Step
-
-The next logical task from `ROADMAP.md`.
-
-Keep reports concise but sufficiently detailed for review.
-
-## 13. Prohibited Actions Without Approval
-
-Do not:
-
-- Change the approved business model.
-- Add pages outside the approved scope.
-- Introduce a backend, CMS, database, or authentication.
-- Replace the established technology stack.
-- Add major dependencies.
-- Make substantial architectural changes.
-- Delete important existing files.
-- Rewrite working configurations without a clear reason.
-- Invent real-world company claims.
-- Skip required validation.
-- Start a new major stage without approval.
-
-## 14. Definition of Done
-
-A task is complete only when:
-
-- Its acceptance criteria have been addressed.
-- The implementation follows the project documentation.
-- No unrelated changes were introduced.
-- Relevant validation has been performed.
-- Changed files are reported.
-- Remaining limitations are disclosed.
-
-Do not equate code generation with task completion.
+No license has been specified yet. Do not assume that this repository grants permission for redistribution or reuse.
