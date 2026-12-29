@@ -14,4 +14,8 @@ export default defineConfig({
       presets: [reactCompilerPreset()],
     }),
   ],
+  server: {
+    port: 3000, // پورت جدید
+    strictPort: true, // اگر پورت اشغال بود، خطا بده (نه اینکه پورت بعدی را بگیرد)
+  },
 });
